@@ -1,91 +1,29 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Placeholder Name — Portfolio</title>
-  <meta name="description" content="Animated portfolio landing page template." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Placeholder Name — Interactive Portfolio Hero</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="noise" aria-hidden="true"></div>
-  <div class="cursor" aria-hidden="true"></div>
-  <div class="cursor-dot" aria-hidden="true"></div>
+  <main class="hero" aria-label="Interactive portfolio landing page">
+    <canvas id="fluid" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
 
-  <header class="nav" data-reveal>
-    <a class="brand magnetic" href="#top" aria-label="Home">PN</a>
-    <nav class="nav-links" aria-label="Primary navigation">
-      <a class="magnetic" href="#work">Work</a>
-      <a class="magnetic" href="#about">About</a>
-      <a class="magnetic" href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main id="top">
-    <section class="hero" aria-label="Portfolio intro">
-      <div class="hero-bg orb-one"></div>
-      <div class="hero-bg orb-two"></div>
-
-      <p class="eyebrow" data-reveal>Available for selected projects</p>
-
-      <div class="hero-type" aria-label="Placeholder Name, Placeholder Title">
-        <h1 class="headline layer layer-back" data-speed="-0.65">PLACEHOLDER NAME</h1>
-        <h1 class="headline layer layer-front" data-speed="0.45">PLACEHOLDER NAME</h1>
-        <p class="subhead layer layer-back" data-speed="0.75">PLACEHOLDER TITLE</p>
-        <p class="subhead layer layer-front" data-speed="-0.35">PLACEHOLDER TITLE</p>
-      </div>
-
-      <div class="scroll-hint" data-reveal>
-        <span>Scroll</span>
-        <span class="line"></span>
-      </div>
+    <section class="hero-content">
+      <h1 class="hero-name" data-text="PLACEHOLDER NAME">PLACEHOLDER NAME</h1>
+      <p class="hero-title">PLACEHOLDER TITLE</p>
+      <a class="portfolio-button" href="#portfolio" aria-label="Open portfolio">
+        <span>Portfolio</span>
+        <span class="arrow">→</span>
+      </a>
     </section>
 
-    <section class="marquee" aria-label="Capabilities">
-      <div class="marquee-track">
-        <span>DESIGN</span><span>IDENTITY</span><span>ART DIRECTION</span><span>WEB</span><span>MOTION</span><span>STRATEGY</span>
-        <span>DESIGN</span><span>IDENTITY</span><span>ART DIRECTION</span><span>WEB</span><span>MOTION</span><span>STRATEGY</span>
-      </div>
-    </section>
-
-    <section id="work" class="section work">
-      <div class="section-title" data-reveal>
-        <p>Selected work</p>
-        <h2>Interactive systems with sharp visual direction.</h2>
-      </div>
-      <div class="work-grid">
-        <article class="project-card tilt" data-reveal>
-          <span>01</span>
-          <h3>Project Placeholder</h3>
-          <p>Brand system, visual language, and animated landing experience.</p>
-        </article>
-        <article class="project-card tilt" data-reveal>
-          <span>02</span>
-          <h3>Project Placeholder</h3>
-          <p>Editorial identity, campaign direction, and digital interaction.</p>
-        </article>
-        <article class="project-card tilt" data-reveal>
-          <span>03</span>
-          <h3>Project Placeholder</h3>
-          <p>Portfolio architecture, motion framework, and conversion flow.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="about" class="section about">
-      <p class="huge-copy" data-reveal>
-        A minimal portfolio shell built around expressive typography, pointer-reactive motion, layered text, and elegant page transitions.
-      </p>
-    </section>
-
-    <section id="contact" class="section contact">
-      <a href="mailto:hello@example.com" class="contact-link magnetic" data-reveal>Let’s talk</a>
-    </section>
+    <p class="hint">Move your cursor</p>
   </main>
 
-  <script src="./script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
